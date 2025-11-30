@@ -1,0 +1,253 @@
+[
+  {
+    "from": "dd",
+    "to": "ll",
+    "text": "hi",
+    "timestamp": "2025-11-28T17:39:24.508Z"
+  },
+  {
+    "from": "ll",
+    "to": "dd",
+    "text": "how are you",
+    "timestamp": "2025-11-28T17:39:31.781Z"
+  },
+  {
+    "from": "dd",
+    "to": "group",
+    "text": "im good",
+    "timestamp": "2025-11-28T17:39:38.664Z"
+  },
+  {
+    "from": "dd",
+    "to": "group",
+    "text": "ur goof",
+    "timestamp": "2025-11-28T17:39:48.241Z"
+  },
+  {
+    "from": "jj",
+    "to": "group",
+    "text": "hi",
+    "timestamp": "2025-11-28T17:40:02.857Z"
+  },
+  {
+    "from": "ll",
+    "to": "group",
+    "text": "hi",
+    "timestamp": "2025-11-28T17:44:29.252Z"
+  },
+  {
+    "from": "kk",
+    "to": "uu",
+    "text": "uu",
+    "timestamp": "2025-11-28T17:45:53.265Z"
+  },
+  {
+    "from": "uu",
+    "to": "group",
+    "text": "hello",
+    "timestamp": "2025-11-28T17:46:04.208Z"
+  },
+  {
+    "from": "lp",
+    "to": "pl",
+    "text": "Screenshot 2025-05-08 113220.png",
+    "type": "image",
+    "timestamp": "2025-11-28T17:51:51.571Z"
+  },
+  {
+    "from": "aaa",
+    "to": "rr",
+    "text": "hi",
+    "type": "text",
+    "timestamp": "2025-11-29T05:34:37.503Z"
+  },
+  {
+    "from": "aaa",
+    "to": "rr",
+    "text": "hi",
+    "type": "text",
+    "timestamp": "2025-11-29T05:34:45.186Z"
+  },
+  {
+    "from": "dawit",
+    "to": "robel",
+    "text": "hi",
+    "type": "text",
+    "timestamp": "2025-11-29T05:36:00.360Z"
+  },
+  {
+    "from": "robel",
+    "to": "dawit",
+    "text": "hi",
+    "type": "text",
+    "timestamp": "2025-11-29T05:36:06.037Z"
+  },
+  {
+    "from": "robel",
+    "to": "dawit",
+    "text": "hhhh",
+    "type": "text",
+    "timestamp": "2025-11-29T05:36:13.300Z"
+  },
+  {
+    "from": "robel",
+    "to": "ast",
+    "text": "hi",
+    "type": "text",
+    "timestamp": "2025-11-29T05:42:50.067Z"
+  },
+  {
+    "from": "ast",
+    "to": "robel",
+    "text": "hello",
+    "type": "text",
+    "timestamp": "2025-11-29T05:42:59.557Z"
+  },
+  {
+    "from": "lk",
+    "to": "kl",
+    "text": "hi",
+    "type": "text",
+    "timestamp": "2025-11-30T10:45:03.513Z"
+  },
+  {
+    "from": "lk",
+    "to": "kl",
+    "text": "df",
+    "type": "text",
+    "timestamp": "2025-11-30T10:45:07.890Z"
+  },
+  {
+    "from": "kl",
+    "to": "lk",
+    "text": "oop",
+    "type": "text",
+    "timestamp": "2025-11-30T10:45:14.737Z"
+  },
+  {
+    "from": "rr",
+    "to": "group",
+    "text": "hi",
+    "type": "text",
+    "timestamp": "2025-11-30T10:48:20.424Z"
+  },
+  {
+    "from": "ww",
+    "to": "rr",
+    "text": "hello",
+    "type": "text",
+    "timestamp": "2025-11-30T10:48:43.312Z"
+  },
+  {
+    "from": "rr",
+    "to": "group",
+    "text": "hello",
+    "type": "text",
+    "timestamp": "2025-11-30T10:48:52.357Z"
+  },
+  {
+    "from": "ww",
+    "to": "rr",
+    "text": "hello",
+    "type": "text",
+    "timestamp": "2025-11-30T10:49:00.652Z"
+  },
+  {
+    "from": "rr",
+    "to": "ww",
+    "text": "hi",
+    "type": "text",
+    "timestamp": "2025-11-30T10:49:09.400Z"
+  },
+  {
+    "from": "hello",
+    "to": "welcome",
+    "text": "hi",
+    "type": "text",
+    "timestamp": "2025-11-30T10:52:42.357Z"
+  },
+  {
+    "from": "welcome",
+    "to": "hello",
+    "text": "hello",
+    "type": "text",
+    "timestamp": "2025-11-30T10:52:48.550Z"
+  },
+  {
+    "from": "hello",
+    "to": "group",
+    "text": "hello",
+    "type": "text",
+    "timestamp": "2025-11-30T10:53:18.982Z"
+  },
+  {
+    "from": "welcome",
+    "to": "hello",
+    "text": "hi",
+    "type": "text",
+    "timestamp": "2025-11-30T10:55:15.388Z"
+  },
+  {
+    "from": "hello",
+    "to": "welcome",
+    "text": "bue",
+    "type": "text",
+    "timestamp": "2025-11-30T10:55:22.616Z"
+  },
+  {
+    "from": "lu",
+    "to": "ju",
+    "text": "pls",
+    "type": "text",
+    "timestamp": "2025-11-30T10:57:55.762Z"
+  },
+  {
+    "from": "ju",
+    "to": "lu",
+    "text": "Screenshot 2025-04-15 115847.png",
+    "type": "image",
+    "timestamp": "2025-11-30T10:58:04.078Z"
+  },
+  {
+    "from": "lu",
+    "to": "ju",
+    "text": "wow",
+    "type": "text",
+    "timestamp": "2025-11-30T10:58:21.054Z"
+  },
+  {
+    "from": "ju",
+    "to": "lu",
+    "text": "amazing",
+    "type": "text",
+    "timestamp": "2025-11-30T10:58:29.738Z"
+  },
+  {
+    "from": "hih",
+    "to": "lul",
+    "text": "hello",
+    "type": "text",
+    "timestamp": "2025-11-30T11:01:17.754Z"
+  },
+  {
+    "from": "lul",
+    "to": "hih",
+    "text": "how are you",
+    "type": "text",
+    "timestamp": "2025-11-30T11:01:33.195Z"
+  },
+  {
+    "from": "hih",
+    "to": "lul",
+    "text": "Screenshot 2025-05-14 213252.png",
+    "type": "image",
+    "timestamp": "2025-11-30T11:01:43.074Z"
+  },
+  {
+    "from": "lul",
+    "to": "hih",
+    "text": "thank you",
+    "type": "text",
+    "timestamp": "2025-11-30T11:01:54.929Z"
+  }
+]
